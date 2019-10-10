@@ -9,3 +9,4 @@ git status    #查看是否还有未提交
 git remote  add  origin  你的仓库地址    #远程仓库关联到origin名称上
 git push origin master    #将add内容推送到远程仓库   
 ```
+4. 其他参考文章：[将本地文件夹push到github仓库](https://www.cnblogs.com/njqa/p/6515713.html)
